@@ -1,0 +1,118 @@
+body {
+  font-family: Calibri, Arial, sans-serif;
+  background: #fff;
+  padding: 20px;
+}
+.main-title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 25px;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.form-box {
+  width: 40%;
+  border: 1px solid #ccc;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+.resume {
+  width: 60%;
+  padding: 20px;
+  border: 1px solid #ccc;
+  line-height: 1.3;
+  font-size: 14px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+#rName {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0066CC;
+  margin-bottom: 6px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #0066CC;
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+.line {
+  height: 1px;
+  background: #0066CC;
+  margin: 10px 0;
+  opacity: 0.6;
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+.proj-title {
+  font-weight: bold;
+}
+
+.sign {
+  text-align: right;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+@media print {
+  .form-box { display: none; }
+  .resume { width: 100%; border: none; }
+}
+.download-btn {
+  background-color: #0066CC;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+.download-btn:hover {
+  background-color: #004C99;
+}
+@page {
+  size: A4;
+  margin: 10mm;
+}
+@media print {
+  .form-box { display: none; }
+  .resume { width: 100%; border: none; }
+  .download-btn { display: none !important; } /* <-- Add this */
+}
+.sign {
+  display: none;
+}
+@media print {
+  .main-title {
+    display: none !important;
+  }
+}
+

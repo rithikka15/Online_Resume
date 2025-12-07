@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="main-title">Online Resume Builder</h1>
+
+<div class="container">
+
+  <!-- LEFT INPUTS -->
+  <div class="form-box">
+    <h2>Fill Your Resume</h2>
+
+    <label>Name</label>
+    <input id="nameInput" oninput="updateResume()">
+
+    <label>City, Location</label>
+    <input id="cityInput" oninput="updateResume()">
+
+    <label>Email</label>
+    <input id="emailInput" oninput="updateResume()">
+
+    <label>Phone</label>
+    <input id="phoneInput" oninput="updateResume()">
+
+    <label>LinkedIn</label>
+    <input id="linkInput" oninput="updateResume()">
+
+    <label>Career Objective</label>
+    <textarea id="objInput" oninput="updateResume()"></textarea>
+
+    <label>Education (one entry per line)</label>
+    <textarea id="eduInput" oninput="updateResume()"></textarea>
+
+    <label>Academic Project (title + bullets)</label>
+    <textarea id="projInput" oninput="updateResume()"></textarea>
+
+    <label>Technical Skills (one per line)</label>
+    <textarea id="techInput" oninput="updateResume()"></textarea>
+
+    <label>Soft Skills (one per line)</label>
+    <textarea id="softInput" oninput="updateResume()"></textarea>
+
+    <label>Languages Known (one per line)</label>
+    <textarea id="langInput" oninput="updateResume()"></textarea>
+
+    <label>Hobbies & Interests (one per line)</label>
+    <textarea id="hobbyInput" oninput="updateResume()"></textarea>
+
+    <label>Declaration</label>
+    <textarea id="decInput" oninput="updateResume()"></textarea>
+
+    <label>Date</label>
+    <input id="dateInput" oninput="updateResume()">
+
+    <label>Place</label>
+    <input id="placeInput" oninput="updateResume()">
+
+  </div>
+
+  <!-- RIGHT Resume Preview -->
+  <button class="download-btn" onclick="downloadPDF()">Download PDF</button>
+
+ <div class="resume" id="resume">
+
+  <h1 id="rName">YOUR NAME</h1>
+  <p id="rCity"></p>
+  <p id="rEmail"></p>
+  <p id="rPhone"></p>
+  <p id="rLink"></p>
+
+  <h2 class="title">CAREER OBJECTIVE</h2>
+  <p id="rObj"></p>
+
+  <div class="line"></div>
+
+  <h2 class="title">EDUCATION</h2>
+  <ul id="rEdu"></ul>
+
+  <h2 class="title">ACADEMIC PROJECT</h2>
+  <p id="rProjTitle" class="proj-title"></p>
+  <ul id="rProjPoints"></ul>
+
+  <h2 class="title">TECHNICAL SKILLS</h2>
+  <ul id="rTech"></ul>
+
+  <h2 class="title">SOFT SKILLS</h2>
+  <ul id="rSoft"></ul>
+
+  <h2 class="title">LANGUAGES KNOWN</h2>
+  <ul id="rLang"></ul>
+
+  <h2 class="title">HOBBIES & INTERESTS</h2>
+  <ul id="rHobby"></ul>
+
+  <h2 class="title">DECLARATION</h2>
+  <p id="rDec"></p>
+  <p id="rDate"></p>
+  <p id="rPlace"></p>
+
+  <p class="sign">Signature</p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
